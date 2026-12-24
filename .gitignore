@@ -1,0 +1,18 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Certificates and private keys
+*.p12
+*.pfx
+*.pem
+*.key
+*.jks
+
+# MATLAB autosaves and compiled files
+*.asv
+*.mex*
+*.p
